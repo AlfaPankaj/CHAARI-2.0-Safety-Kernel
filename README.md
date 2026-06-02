@@ -6,6 +6,9 @@
 
 **CHAARI 2.0 Safety Kernel** is a production-grade, code-first AI safety layer designed to protect Large Language Model (LLM) applications from malicious intent, prompt injections, and system-level exploits. 
 
+> [!TIP]
+> **Looking for the full project?** The complete source code and working model of the AI assistant can be found at the [**CHAARI 2.0 Main Repository**](https://github.com/AlfaPankaj/CHAARI_2.0.git).
+
 While most safety layers rely on slow and bypassable LLM prompts, this kernel provides a **deterministic gatekeeper** built on explicit patterns, processing requests in **sub-millisecond** time with 100% auditability.
 
 ---
